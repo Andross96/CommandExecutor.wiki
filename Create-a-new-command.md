@@ -1,4 +1,4 @@
-For this tutorial, will try to create a new /welcome command, which will send multiple message in chat.
+For this tutorial, will try to create a simple new /welcome command (without args), which will send multiple message in chat.
 
 ## Config.yml part
 To create a new command, edit in the config.yml file, and add a new YAML list in 'commands' node, like this:
@@ -9,7 +9,7 @@ commands:
   - ''
 ```
 
-First, we have to put the options we want for the command. Let's say we'll need "mycommand.welcome" permission, just add it like this:
+First, we have to put the options we want for the command. Let's say we'll need "mycommand.welcome" permission, just add it like this:(optional!)
 ```
 commands: 
   welcome:
