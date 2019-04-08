@@ -36,5 +36,7 @@ Your command is now saved!
 When you enter /welcome command, it will execute /commandexecutor welcome, and will execute all listed commands in the config.yml
 
 N.B: if you edit the config.yml, don't forget to /commandexecutor reload in game!
+
 N.B2: if you edit the commands.yml, don't forget to /reload your server!
+
 N.B3: list of available option & utilities [here](https://github.com/Andross96/CommandExecutor/wiki/Configuration-file)
