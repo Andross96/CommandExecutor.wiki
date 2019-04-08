@@ -1,0 +1,24 @@
+For this tutorial, will try to create a new /welcome command, which will send multiple message in chat.
+To create a new command, edit in the config.yml file, and create a new YAML list in 'commands' node, like this:
+
+```commands: 
+  welcome:
+  - ''```
+
+First, we have to put the options we want for the command (list of options here: https://github.com/Andross96/CommandExecutor/wiki/Configuration-file)
+Let's say we'll need "mycommand.welcome" permission, just add it like this:
+```commands: 
+  welcome:
+  - '%permission%mycommand.welcome'```
+
+After this, we can use the %sendMessage% utility(list available in the same page that list of options) to send messages in chat, like this:
+```commands: 
+  welcome:
+  - '%say%&l&aHello, welcome to our server!'
+  - '%say%&aThis is a simple survival server. Use /kit info to get a book!'
+  - '%say%&2You can visit our website for more informations.'```
+
+Config.yml part finished!
+Just add the alias in commands.yml now (in your server folder), like this:
+```  welcome:
+  - commandexecutor welcome```
