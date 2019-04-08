@@ -4,3 +4,6 @@
 
 ## Configuration file:
 * [**Configuration file**](https://github.com/Andross96/CommandExecutor/wiki/Configuration-file)
+
+## Tutorial:
+* [**Create a new command**](https://github.com/Andross96/CommandExecutor/wiki/Create-a-new-command)
