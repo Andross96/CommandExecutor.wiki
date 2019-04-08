@@ -7,3 +7,4 @@ Welcome to the CommandExecutor wiki!
 
 ## Tutorials
 * [**Create a new command**](https://github.com/Andross96/CommandExecutor/wiki/Create-a-new-command)
+* [**Recode an existant command**](https://github.com/Andross96/CommandExecutor/wiki/Recode-an-existant-command)
