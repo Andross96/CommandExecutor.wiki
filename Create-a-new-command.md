@@ -1,5 +1,6 @@
 For this tutorial, will try to create a new /welcome command, which will send multiple message in chat.
 
+## Config.yml part
 To create a new command, edit in the config.yml file, and add a new YAML list in 'commands' node, like this:
 
 ```
@@ -24,7 +25,7 @@ commands:
   - '%say%&2You can visit our website for more informations.'
 ```
 
-Config.yml part finished!
+## Commands.yml part
 Just add the alias in commands.yml now (in your server folder), like this:
 ```  
 aliases:
